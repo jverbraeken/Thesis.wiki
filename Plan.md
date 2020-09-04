@@ -24,6 +24,14 @@ Add trimmed mean or median as defense mechanism against poisoning attacks https:
 - Other papers use KRUM: https://arxiv.org/pdf/1811.09904.pdf
 
 ## Step 6
+Do something to prevent Sybil attacks
+- E.g. PoS: https://arxiv.org/pdf/1811.09904.pdf
+
+## Step 7
+Do something to guarantee user privacy
+- E.g. differentially private noise / Shamir secrets: https://arxiv.org/pdf/1811.09904.pdf
+
+## Step 6
 Replace SGD (that everyone uses, why???) with something way better https://ruder.io/optimizing-gradient-descent/index.html#whichoptimizertouse
 
 # Could-haves
