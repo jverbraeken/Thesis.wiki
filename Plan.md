@@ -21,6 +21,7 @@ Want to do it differently: you only get updates when you reasonably contribute m
 
 ## Step 5
 Add trimmed mean or median as defense mechanism against poisoning attacks https://www.usenix.org/system/files/sec20summer_fang_prepub.pdf
+- Other papers use KRUM: https://arxiv.org/pdf/1811.09904.pdf
 
 ## Step 6
 Replace SGD (that everyone uses, why???) with something way better https://ruder.io/optimizing-gradient-descent/index.html#whichoptimizertouse
