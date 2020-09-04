@@ -11,5 +11,13 @@ Successfully train a CNN on the MNIST database on a single node
 Implement most basic gossiping protocol for distributed CNN-training: https://arxiv.org/pdf/1611.04581.pdf
 
 # Should-haves
+## Step 4
+Add incentive mechanism
+- Stackelberg: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8963610 / https://arxiv.org/pdf/1911.05642.pdf
+- Contract theory: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8851649 / https://dl.acm.org/doi/pdf/10.1145/3375627.3375840
+Want to do it differently: you only get updates when you reasonably contribute model updates to the system
+
+## Step 5
+Add trimmed mean or median as defense mechanism against poisoning attacks https://www.usenix.org/system/files/sec20summer_fang_prepub.pdf
 
 # Could-haves
