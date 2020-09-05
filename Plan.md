@@ -16,6 +16,7 @@ Add incentive mechanism
 - Stackelberg: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8963610 / https://arxiv.org/pdf/1911.05642.pdf
 - Contract theory: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8851649 / https://dl.acm.org/doi/pdf/10.1145/3375627.3375840
 - Reputation: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8832210&tag=1
+
 Want to do it differently: you only get updates when you reasonably contribute model updates to the system
 - However, creates a closed ecosystem => no-one will voluntarily contribute to multiple models
 
