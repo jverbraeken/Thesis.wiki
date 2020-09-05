@@ -17,18 +17,15 @@ Add incentive mechanism
 - Contract theory: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8851649 / https://dl.acm.org/doi/pdf/10.1145/3375627.3375840
 - Reputation: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8832210&tag=1
 
-Want to do it differently: you only get updates when you reasonably contribute model updates to the system
-- However, creates a closed ecosystem => no-one will voluntarily contribute to multiple models
+I want to take a different approach: (1) strong identities by giving people €0,01 when they use the app and hashing their bank account, (2) letting everyone verify if contribution of random other person improves the accuracy based on his/her own data => put this on the blockchain, (3) you only get updates when you reasonably contribute model updates to the system => infer from blockchain
 
-## Step 5
+## Alternative Step 4
 Add trimmed mean or median as defense mechanism against poisoning attacks https://www.usenix.org/system/files/sec20summer_fang_prepub.pdf
 - Other papers use KRUM: https://arxiv.org/pdf/1811.09904.pdf
-
-## Step 6
-Do something to prevent Sybil attacks
+And do something else to prevent Sybil attacks
 - E.g. PoS: https://arxiv.org/pdf/1811.09904.pdf
 
-## Step 7
+## Step 5
 Do something to guarantee user privacy
 - E.g. differentially private noise / Shamir secrets: https://arxiv.org/pdf/1811.09904.pdf
 
