@@ -34,7 +34,11 @@ Useless literature stuff:
 Use differentially private noise to enhance privacy
 - Also consider using Shamir secrets: https://arxiv.org/pdf/1811.09904.pdf
 
+# Could-haves
 ## Step 6
 Replace SGD (that everyone uses, why???) with something way better https://ruder.io/optimizing-gradient-descent/index.html#whichoptimizertouse
 
-# Could-haves
+## Step 7
+Develop a general supply/demand platform where people can request other people to train their models, people choose which models they want to train
+- Financial incentives
+- Both federated and distributed learning
