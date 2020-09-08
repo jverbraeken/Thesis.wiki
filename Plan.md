@@ -18,24 +18,21 @@ Implement most basic gossiping protocol for distributed CNN-training: https://ar
 Prevent attacks (sybil + injection)
 
 1. Strong identities by giving people €0,01 when they use the app and hashing their bank account
-2. Letting everyone verify if contribution of a random other person improves the accuracy based on his/her own data => put this on the blockchain (RONI)
-3. You only get updates when you reasonably contribute model updates to the system => infer from blockchain
+2. Peers select models by considering the reputation of the peers that created them
+3. Letting everyone verify if contribution of a random other person improves the accuracy based on his/her own data => put this on the blockchain (RONI)
 - Create block type II: *blk_reputation*
+- Perhaps also establish reputation based on KRUM, median, FoolsGold, ...
+- Put most emphasis on most recent interactions in calculating someone's reputation
+- Incentive mechanism: limit functionality of app when people don't train the model
 
 Useless literature stuff:
 - Stackelberg: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8963610 / https://arxiv.org/pdf/1911.05642.pdf
 - Contract theory: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8851649 / https://dl.acm.org/doi/pdf/10.1145/3375627.3375840
 - Reputation: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8832210&tag=1
 
-## Alternative Step 4
-Add trimmed mean or median as defense mechanism against poisoning attacks https://www.usenix.org/system/files/sec20summer_fang_prepub.pdf
-- Other papers use KRUM: https://arxiv.org/pdf/1811.09904.pdf
-And do something else to prevent Sybil attacks
-- E.g. PoS: https://arxiv.org/pdf/1811.09904.pdf
-
 ## Step 5
-Do something to guarantee user privacy
-- E.g. differentially private noise / Shamir secrets: https://arxiv.org/pdf/1811.09904.pdf
+Use differentially private noise to enhance privacy
+- Also consider using Shamir secrets: https://arxiv.org/pdf/1811.09904.pdf
 
 ## Step 6
 Replace SGD (that everyone uses, why???) with something way better https://ruder.io/optimizing-gradient-descent/index.html#whichoptimizertouse
