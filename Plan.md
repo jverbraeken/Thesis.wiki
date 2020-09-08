@@ -47,4 +47,4 @@ Develop a general supply/demand platform where people can request other people t
 
 ## Step 8
 Take the average of lots of models in the early stages of the network (initially large fluctuations) and phase this averaging out when the model eventually converges
-- Use averaging based on weights to put more emphasis on models trained with lots of training data
+- Use averaging based on weights to put more emphasis on models trained with lots of training data (FedAVG / FedSGD)
