@@ -44,3 +44,6 @@ Replace SGD (that everyone uses, why???) with something way better https://ruder
 Develop a general supply/demand platform where people can request other people to train their models, people choose which models they want to train
 - Financial incentives
 - Both federated and distributed learning
+
+## Step 8
+Take the average of lots of models in the early stages of the network (initially large fluctuations) and phase this averaging out when the model eventually converges
