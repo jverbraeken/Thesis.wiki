@@ -33,6 +33,8 @@ Useless literature stuff:
 ## Step 5
 Use differentially private noise to enhance privacy
 - Also consider using Shamir secrets: https://arxiv.org/pdf/1811.09904.pdf
+- Or make all peers completely anonymous
+- Or apply dimensionality reduction (PCA): https://arxiv.org/pdf/1902.10799.pdf
 
 # Could-haves
 ## Step 6
