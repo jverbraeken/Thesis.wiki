@@ -21,17 +21,20 @@ Implement most basic gossiping protocol for distributed CNN-training: https://ar
 Prevent attacks (sybil + injection)
 
 1. Strong identities by giving people €0,01 when they use the app and hashing their bank account
-2. Peers select models by considering the reputation of the peers that created them
+2. Peers select models by (1) taking a sample of models based on the reputation of the peers that created them, and (2) test their performance on their local data, take the 3 best performing models, and take the average of them
 3. Letting everyone verify if contribution of a random other person improves the accuracy based on his/her own data => put this on the blockchain (RONI)
 - Create block type II: *blk_reputation*
-- Perhaps also establish reputation based on KRUM, median, FoolsGold, ...
+- Establish reputation based on KRUM, median, FoolsGold, ...
+- Problem: doesn't work well for non-IID environments...
 - Put most emphasis on most recent interactions in calculating someone's reputation
 - Incentive mechanism: limit functionality of app when people don't train the model
+- Reputation calculation also based on how well a peer evaluates other peers
 
-Useless literature stuff:
-- Stackelberg: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8963610 / https://arxiv.org/pdf/1911.05642.pdf
-- Contract theory: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8851649 / https://dl.acm.org/doi/pdf/10.1145/3375627.3375840
-- Reputation: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8832210&tag=1
+Literature:
+- https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8832210
+- https://arxiv.org/pdf/1811.09904.pdf (reputation denoted as "stake")
+- https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8994206
+- https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9150433 (want to take similar approach, but with reputations)
 
 ## Step 5
 Use differentially private noise to enhance privacy
