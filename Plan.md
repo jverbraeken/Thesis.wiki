@@ -1,6 +1,6 @@
 Nota bene: must-haves refers explicitly not to what has to be completed to successfully finish the thesis, but rather to what parts of the system should work before it can be used by the end-users
 
-We choose to study federated learning (instead of distributed learning), because this field is less researched, poses more significant challenges regarding incentives/privacy, and does not necessarily depend on a central party which justifies the usage of the Trustchain
+We choose to focus first on federated learning (instead of distributed learning), because this field is less researched and poses more significant challenges regarding incentives/privacy/security. When this works, extending the functionality to support distributed learning is fairly trivial.
 
 # Must-haves
 ## Step 1
