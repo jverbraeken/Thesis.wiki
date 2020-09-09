@@ -25,7 +25,7 @@ Prevent attacks (sybil + injection)
 3. Letting everyone verify if contribution of a random other person improves the accuracy based on his/her own data => put this on the blockchain (RONI)
 - Create block type II: *blk_reputation*
 - Establish reputation based on KRUM, median, FoolsGold, ...
-- Problem: doesn't work well for non-IID environments...
+- Problem: doesn't work well for non-IID environments, see: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9066920
 - Put most emphasis on most recent interactions in calculating someone's reputation
 - Incentive mechanism: limit functionality of app when people don't train the model
 - Reputation calculation also based on how well a peer evaluates other peers
