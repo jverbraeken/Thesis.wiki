@@ -4,7 +4,10 @@ We choose to study federated learning (instead of distributed learning), because
 
 # Must-haves
 ## Step 1
-Create IPv8 overlay in SuperApp and let it run on a few servers
+Create IPv8 overlay in SuperApp and let it run on a few servers, see:
+- https://github.com/Tribler/kotlin-ipv8/blob/8792a95243f84979dfeaaaf37fae78c8d0485df8/doc/OverlayTutorial.md
+- https://github.com/Tribler/kotlin-ipv8/tree/8792a95243f84979dfeaaaf37fae78c8d0485df8
+- https://github.com/Tribler/trustchain-superapp/blob/master/doc/AppTutorial.md
 
 ## Step 2
 Successfully train a CNN on the MNIST database on a single node
